@@ -2,11 +2,11 @@
 
 <a href="https://devdistrict.xyz"><img src="assets/dev-district-logo.png" width="420" alt="Dev District" /></a>
 
-# Dev District Sound Engineer
+# Roblox Sound Engineer
 
 </div>
 
-A professional sound engineer skill for Roblox games, by [Dev District](https://devdistrict.xyz).
+Roblox Sound Engineer is a professional sound engineer skill for Roblox games, by [Dev District](https://devdistrict.xyz).
 
 Give this skill to your AI assistant and it does a full audio pass on your game like a hired sound designer. Ambience, positional spot sounds, random one shots, gameplay sounds, and UI sounds, all matched to the scenery and what is happening in the game.
 

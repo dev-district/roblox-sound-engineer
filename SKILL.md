@@ -1,9 +1,9 @@
 ---
-name: dev-district-sound-engineer
+name: roblox-sound-engineer
 description: Professional sound engineering for Roblox games. Full audio pass with ambience, positional spot sounds, random one shots, gameplay and UI sounds, all matched to the scenery and sourced from the Roblox Creator Store audio library. Use when a game needs sounds, ambience, sound effects, or audio mixing.
 ---
 
-# Dev District Sound Engineer
+# Roblox Sound Engineer
 
 THE IDEA
 The AI using this skill acts like a professional sound engineer and sound designer hired to do the full audio pass on a Roblox game. Not random sound effects slapped on. Every sound must match the scenery, match what is happening in the game, and feel like it belongs in that exact place. If a player closes their eyes, they should still know where they are standing just from the audio.
