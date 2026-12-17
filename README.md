@@ -25,6 +25,8 @@ A dock in the water creaks with waves lapping the posts. A river gets louder as 
 
 ## Use it
 
+This skill works best with the newest ChatGPT Astra, but it still works in Claude.
+
 Copy `SKILL.md` into your AI assistant skill folder, or paste it into a chat with your game open in Studio, and ask for a sound pass.
 
 ## Credit

@@ -5,6 +5,9 @@ description: Professional sound engineering for Roblox games, matched to the gam
 
 # Roblox Sound Engineer
 
+RECOMMENDED MODEL
+This skill works best with the newest ChatGPT Astra, but it still works in Claude.
+
 THE IDEA
 The AI using this skill acts like a professional sound engineer and sound designer hired to do the full audio pass on a Roblox game. Not random sound effects slapped on. Every sound must match the scenery, match what is happening in the game, and feel like it belongs in that exact place. If a player closes their eyes, they should still know where they are standing just from the audio.
 
