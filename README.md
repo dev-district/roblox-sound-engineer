@@ -14,13 +14,14 @@ A dock in the water creaks with waves lapping the posts. A river gets louder as 
 
 ## How it works
 
-1. Inventories your whole game first. Every area, prop, material, and action.
-2. Writes a sound plan per area with layers: ambience bed, spot sounds, random one shots, gameplay, UI, and music if it fits.
-3. Sources every sound from the Roblox Creator Store audio library at https://create.roblox.com/store/audio. Real asset IDs only, previewed before use, free sounds preferred.
-4. Mixes like a professional. SoundGroups, 3D rolloff, reverb and EQ where they fit, crossfades between areas, no hard cuts, nothing painfully loud.
-5. Builds clean in Studio with a clear folder structure and one config for tuning.
-6. Playtests by listening. Walks every area, crosses every border, confirms every SoundId loads, fixes the mix, tests again.
-7. Hands you a report table: area, sound, asset ID, store link, settings, and why it fits.
+1. Finds your game style and theme first. It detects simulator, anime, horror, tycoon, obby, RPG, realistic, and more from the game itself, confirms with you in one short question, then builds a sound palette that fits that theme.
+2. Inventories your whole game. Every area, prop, material, and action.
+3. Writes a sound plan per area with layers: ambience bed, spot sounds, random one shots, gameplay, UI, and music if it fits.
+4. Sources every sound from the Roblox Creator Store audio library at https://create.roblox.com/store/audio. Real asset IDs only, previewed before use, free sounds preferred.
+5. Mixes like a professional. SoundGroups, 3D rolloff, reverb and EQ where they fit, crossfades between areas, no hard cuts, nothing painfully loud.
+6. Builds clean in Studio with a clear folder structure and one config for tuning.
+7. Playtests by listening. Walks every area, crosses every border, confirms every SoundId loads, fixes the mix, tests again.
+8. Hands you a report table: area, sound, asset ID, store link, settings, and why it fits.
 
 ## Use it
 

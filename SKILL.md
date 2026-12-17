@@ -1,12 +1,34 @@
 ---
 name: roblox-sound-engineer
-description: Professional sound engineering for Roblox games. Full audio pass with ambience, positional spot sounds, random one shots, gameplay and UI sounds, all matched to the scenery and sourced from the Roblox Creator Store audio library. Use when a game needs sounds, ambience, sound effects, or audio mixing.
+description: Professional sound engineering for Roblox games, matched to the game style and theme (simulator, anime, horror, tycoon, and more). Full audio pass with ambience, positional spot sounds, random one shots, gameplay and UI sounds, all matched to the scenery and sourced from the Roblox Creator Store audio library. Use when a game needs sounds, ambience, sound effects, or audio mixing.
 ---
 
 # Roblox Sound Engineer
 
 THE IDEA
 The AI using this skill acts like a professional sound engineer and sound designer hired to do the full audio pass on a Roblox game. Not random sound effects slapped on. Every sound must match the scenery, match what is happening in the game, and feel like it belongs in that exact place. If a player closes their eyes, they should still know where they are standing just from the audio.
+
+STEP 0: FIND THE GAME STYLE AND THEME FIRST
+Every game sounds different, and the same dock should not sound the same in a simulator, an anime game, and a horror game. Before the inventory, work out what kind of game this is.
+
+1. Detect it from the game itself. Look at the game name, the UI style and colors, the models and art style, the mechanics, the currency and rewards, the characters, and the mood of the map. Signals: bright chunky UI with pets, eggs, rebirths, and huge numbers means simulator. Stylized characters, abilities, auras, and dramatic effects means anime. Dark lighting, flashlights, and jumpscare pacing means horror. Conveyors, droppers, and cash collection means tycoon.
+2. Confirm with the user before building. Always ask one short question, with your best guess first, for example: "This looks like a simulator to me. Is that right, or is it more anime, horror, tycoon, obby, RPG, realistic, or something else?" If the user already told you the style, do not ask again. If the game mixes styles, ask which one should lead the sound.
+3. Build a sound palette for that theme and stick to it. The theme decides how realistic or exaggerated every sound is, how the UI and rewards feel, and what music fits:
+   - Simulator: bright, poppy, satisfying. Coin pops, sparkle chimes, big happy reward stingers, soft cartoon ambience. Nothing dark or realistic.
+   - Anime: dramatic and punchy. Whooshes, energy charges, impact booms, aura hums, sharp UI sounds, emotional music in big moments.
+   - Horror: sparse and tense. Long silences, distant creaks, drips, breathing, low drones, sudden stingers used rarely so they still scare.
+   - Tycoon: clean and rewarding. Cash register dings, machine hums, conveyor loops, purchase chimes that make spending feel good.
+   - Obby: light and playful. Bouncy jumps, checkpoint chimes, silly fail sounds, upbeat loops that never annoy on repeat.
+   - RPG and fantasy: warm and epic. Tavern murmur, sword swings, magic sparkles, orchestral style music, nature ambience with depth.
+   - Realistic, military, or shooter: grounded and detailed. Real material footsteps, distant gunfire, radio chatter, no cartoon pops.
+   - Cartoon and kids: exaggerated and friendly. Boings, pops, slide whistles, cheerful birds, everything soft and round.
+   - Racing and vehicles: engine layers that rise with speed, tire screech, wind rush, crowd at the finish.
+   - City and roleplay: lived in. Traffic hum, distant sirens, shop bells, crowd murmur, phone and door sounds.
+   - Sci-fi: electronic and clean. Servo whirs, hologram hums, laser zaps, airlock hisses, synth pads.
+   - Cozy, farming, and fishing: calm and natural. Gentle water, soft birds, wood and rope creaks, quiet reward chimes, no harsh sounds.
+   - Battlegrounds and PVP: fast and aggressive. Hard hits, dash whooshes, kill confirm sounds, tense music that rises in fights.
+4. Write the chosen theme and palette at the top of the sound plan and the final report, so the user can see the direction before judging the result. If a sound fits the scenery but fights the theme, it is the wrong sound. Find another one.
+
 
 EXAMPLES OF THE STANDARD
 - A wooden dock sitting in the middle of water: dock boards creaking, water lapping against the posts, gentle waves, a rope or buoy knocking now and then, distant seagulls if it fits.
